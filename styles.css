@@ -39,6 +39,12 @@ main {
   font-size: 1.5rem;
 }
 
+.header:hover {
+  color: var(--yellow);
+  cursor: pointer;
+  transition: 200ms;
+}
+
 .card .body .tag {
   margin-top: 1rem;
   background-color: var(--yellow);
