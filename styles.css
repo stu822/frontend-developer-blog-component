@@ -45,6 +45,9 @@ main {
   transition: 200ms;
 }
 
+.card .image img {
+  max-width: 100%;
+}
 .card .body .tag {
   margin-top: 1rem;
   background-color: var(--yellow);
@@ -83,4 +86,10 @@ main {
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 375px) {
+  .card {
+    max-width: 90%;
+  }
 }
